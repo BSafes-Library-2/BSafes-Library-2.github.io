@@ -81,7 +81,7 @@ The Hacker News
 </div>
 </div>
 
-
+<div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
 July 20, 2026 -- [Malware](/docs/issues/malware/malware/)<br> 
 {: .fs-4 .fw-700 .lh-0  }
 <p style="font-weight:500; margin:0px" markdown="1">
@@ -93,54 +93,6 @@ A stealthy new malware strain called HOLLOWGRAPH that hijacks Microsoft 365 cale
 </details>
 <div style="text-align: right" markdown="1">
 Cyber Security News
-{: .fs-2 .fw-300 .lh-0}
-</div>
-</div>
-
-<div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
-July 9, 2026 -- [General](/docs/issues/general/general/)<br> 
-{: .fs-4 .fw-700 .lh-0  }
-<p style="font-weight:500; margin:0px" markdown="1">
-Microsoft expects more Windows security updates from AI-discovered flaws<a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-expects-more-windows-security-updates-from-ai-discovered-flaws/"> Full Text</a>
-</p>
-<details>
-  <summary>Abstract</summary>
-Microsoft says Windows users should expect to see an increase in security updates as the company increasingly relies on artificial intelligence to discover vulnerabilities in its codebase.
-</details>
-<div style="text-align: right" markdown="1">
-Bleeping Computer
-{: .fs-2 .fw-300 .lh-0}
-</div>
-</div>
-
-<div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
-June 23, 2026 -- [Vulnerabilities](/docs/issues/vulnerabilities/vulnerabilities/)<br>
-{: .fs-4 .fw-700 .lh-0  }
-<p style="font-weight:500; margin:0px" markdown="1">
-Hole in widely-used FFmpeg codec could crash media servers or enable RCE<a href="https://www.csoonline.com/article/4188531/hole-in-widely-used-ffmpeg-codec-could-crash-media-servers-or-enable-rce.html"> Full Text</a>
-</p>
-<details>
-  <summary>Abstract</summary>
-Research from JFrog into the software supply chain vulnerability points to the need for better visibility into applications, including SBOMs. 
-</details>
-<div style="text-align: right" markdown="1">
-CSO
-{: .fs-2 .fw-300 .lh-0}
-</div>
-</div>
-
-<div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
-June 18, 2026 -- [Vulnerabilities](/docs/issues/vulnerabilities/vulnerabilities/)<br> 
-{: .fs-4 .fw-700 .lh-0  }
-<p style="font-weight:500; margin:0px" markdown="1">
-F5 releases out-of-band patches for two critical NGINX bugs<a href="https://www.scworld.com/news/f5-releases-out-of-band-patches-for-two-critical-nginx-bugs"> Full Text</a>
-</p>
-<details>
-  <summary>Abstract</summary>
-F5 on June 17 released out-of-band security patches to address multiple NGINX web server vulnerabilities, two of them critical.
-</details>
-<div style="text-align: right" markdown="1">
-SC Media
 {: .fs-2 .fw-300 .lh-0}
 </div>
 </div>
