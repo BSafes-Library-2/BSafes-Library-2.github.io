@@ -8,6 +8,20 @@ nav_order: 900031
 
 ## Criminals
 ---
+Aug 26, 2026 <br>
+{: .fs-4 .fw-700 .lh-0  }
+<p style="font-weight:500; margin:0px" markdown="1">
+Interpol Operation Jackal IV Identifies 263 Cybercrime Suspects<a href="https://www.infosecurity-magazine.com/news/interpol-operation-jackal-iv/"> Full Text</a>
+</p>
+<details>
+  <summary>Abstract</summary>
+Interpol has identified 263 suspects and secured 58 arrests in an eight-month operation targeting West African organized crime groups involved in cyber-enabled financial fraud and other crimes.
+</details>
+<div style="text-align: right" markdown="1">
+Infosecurity Magazine
+{: .fs-2 .fw-300 .lh-0}
+</div>
+---
 March 16, 2026 <br>
 {: .fs-4 .fw-700 .lh-0  }
 <p style="font-weight:500; margin:0px" markdown="1">

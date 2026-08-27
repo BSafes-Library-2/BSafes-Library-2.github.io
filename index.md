@@ -34,17 +34,33 @@ BSafes library includes mobile-friendly cybersecurity publications.
 ## News
 {: .fs-6 .label .label-yellow }
 <div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
+Aug 26, 2026 -- [Criminals](/docs/issues/criminals/criminals/)<br>
+{: .fs-4 .fw-700 .lh-0  }
+<p style="font-weight:500; margin:0px" markdown="1">
+Interpol Operation Jackal IV Identifies 263 Cybercrime Suspects<a href="https://www.infosecurity-magazine.com/news/interpol-operation-jackal-iv/"> Full Text</a>
+</p>
+<details>
+  <summary>Abstract</summary>
+Interpol has identified 263 suspects and secured 58 arrests in an eight-month operation targeting West African organized crime groups involved in cyber-enabled financial fraud and other crimes.
+</details>
+<div style="text-align: right" markdown="1">
+Infosecurity Magazine
+{: .fs-2 .fw-300 .lh-0}
+</div>
+</div>
+
+<div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
 Aug 7, 2026 -- [Malware](/docs/issues/malware/malware/)<br> 
 {: .fs-4 .fw-700 .lh-0  }
 <p style="font-weight:500; margin:0px" markdown="1">
-ChainDrop: Inside a Self-Propagating npm Worm<a href="ChainDrop: Inside a Self-Propagating npm Worm"> Full Text</a>
+ChainDrop: Inside a Self-Propagating npm Worm<a href="https://unit42.paloaltonetworks.com/chaindrop-npm-worm-analysis/"> Full Text</a>
 </p>
 <details>
   <summary>Abstract</summary>
 A self-propagating npm worm nicknamed ChainDrop infected over 400 packages that are collectively downloaded hundreds of millions of times each week. This includes malicious versions of widely used packages such as keyv and cacheable-request. Unit 42 has unique observations of this attack.
 </details>
 <div style="text-align: right" markdown="1">
-The Hacker News
+Palo Alto Networks
 {: .fs-2 .fw-300 .lh-0}
 </div>
 </div>
