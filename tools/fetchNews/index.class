@@ -34,6 +34,23 @@ BSafes library includes mobile-friendly cybersecurity publications.
 ## News
 {: .fs-6 .label .label-yellow }
 <div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
+Oct 9, 2026 -- [Education](/docs/issues/education/education/)<br>
+{: .fs-4 .fw-700 .lh-0  }
+<p style="font-weight:500; margin:0px" markdown="1">
+When building an AI-native security program, start with outcomes<a href="https://www.csoonline.com/article/4232574/when-building-an-ai-native-security-program-start-with-outcomes.html"> Full Text</a>
+</p>
+<details>
+  <summary>Abstract</summary>
+Don’t start with an AI roadmap; pick one security task your small team can’t keep up with, point AI at it, and see whether things actually improve.
+</details>
+<div style="text-align: right" markdown="1">
+Krebs on Security
+{: .fs-2 .fw-300 .lh-0}
+</div>
+</div>
+
+
+<div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
 Sep 1, 2026 -- [Breach](/docs/issues/breach/breach/)<br> 
 {: .fs-4 .fw-700 .lh-0  }
 <p style="font-weight:500; margin:0px" markdown="1">

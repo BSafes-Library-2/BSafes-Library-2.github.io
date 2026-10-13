@@ -8,6 +8,20 @@ nav_order: 900053
 
 ## Education
 ---
+Oct 9, 2026 <br>
+{: .fs-4 .fw-700 .lh-0  }
+<p style="font-weight:500; margin:0px" markdown="1">
+When building an AI-native security program, start with outcomes<a href="https://www.csoonline.com/article/4232574/when-building-an-ai-native-security-program-start-with-outcomes.html"> Full Text</a>
+</p>
+<details>
+  <summary>Abstract</summary>
+Don’t start with an AI roadmap; pick one security task your small team can’t keep up with, point AI at it, and see whether things actually improve.
+</details>
+<div style="text-align: right" markdown="1">
+Krebs on Security
+{: .fs-2 .fw-300 .lh-0}
+</div>
+---
 December 11, 2025 <br>
 {: .fs-4 .fw-700 .lh-0  }
 <p style="font-weight:500; margin:0px" markdown="1">
