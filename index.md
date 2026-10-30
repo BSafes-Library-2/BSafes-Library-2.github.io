@@ -34,6 +34,24 @@ BSafes library includes mobile-friendly cybersecurity publications.
 ## News
 {: .fs-6 .label .label-yellow }
 <div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
+Oct 29, 2026 -- [Attack](/docs/issues/attack/attack/)<br> 
+{: .fs-4 .fw-700 .lh-0  }
+<p style="font-weight:500; margin:0px" markdown="1">
+Hugging Face malware campaign returns to hijack GPUs for crypto mining<a href="https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/"> Full Text</a>
+</p>
+<details>
+  <summary>Abstract</summary>
+A cryptomining and backdoor campaign that abuses Hugging Face model repositories came back within days of being taken down.
+
+Its most popular malicious model was downloaded more than 28,000 times.
+</details>
+<div style="text-align: right" markdown="1">
+Bleeping Computer
+{: .fs-2 .fw-300 .lh-0}
+</div>
+</div>
+
+<div class="code-example dont-break-out" markdown="1" style="padding-top:0px;padding-bottom:0px">
 Oct 9, 2026 -- [Education](/docs/issues/education/education/)<br>
 {: .fs-4 .fw-700 .lh-0  }
 <p style="font-weight:500; margin:0px" markdown="1">
